@@ -147,10 +147,10 @@
   },
   {
     "date": "2027-04-24",
-    "name": "Finnish Spring",
+    "name": "Finnish Spring (WRE)",
     "location": "OK Trian",
     "area": "FSO",
-    "filename": "20270424_Finnish_Spring.ics",
+    "filename": "20270424_Finnish_Spring_WRE.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/27157",
     "deadline": "",
     "matka": "Pitkä",
@@ -731,10 +731,10 @@
   },
   {
     "date": "2027-05-30",
-    "name": "SM-keskimatka",
+    "name": "SM-keskimatka (WRE)",
     "location": "Kankaanpään Suunnistajat Rastikarhut",
     "area": "Tuntematon Alue",
-    "filename": "20270530_SM-keskimatka.ics",
+    "filename": "20270530_SM-keskimatka_WRE.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/26694",
     "deadline": "",
     "matka": "Keskimatka",
@@ -940,10 +940,10 @@
   },
   {
     "date": "2027-06-17",
-    "name": "Kajaanin keskimatka M21/W21",
+    "name": "Kajaanin keskimatka M21/W21 (WRE)",
     "location": "Kajaanin Suunnistajat",
     "area": "Kainuu",
-    "filename": "20270617_Kajaanin_keskimatka_M21W21.ics",
+    "filename": "20270617_Kajaanin_keskimatka_M21W21_WRE.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/27911",
     "deadline": "",
     "matka": "Keskimatka",
@@ -1402,6 +1402,23 @@
     "holiday_name": ""
   },
   {
+    "date": "2027-07-31",
+    "name": "Öppna ÖIDM Lång - Avoin ÖID am-pitkä",
+    "location": "IK Falken",
+    "area": "FSO",
+    "filename": "20270731_Öppna_ÖIDM_Lång_-_Avoin_ÖID_am-pitkä.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27951",
+    "deadline": "",
+    "matka": "Pitkä",
+    "cancelled": false,
+    "categories": [
+      "Pitkä",
+      "AM/FSOM"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
     "date": "2027-08-01",
     "name": "Uudenmaan am-viesti",
     "location": "Rasti-Jyry",
@@ -1825,11 +1842,43 @@
     "holiday_name": ""
   },
   {
+    "date": "2027-08-27",
+    "name": "KLL:n mestaruuskilpailut, henkilökohtainen kilpailu",
+    "location": "SK Vuoksi",
+    "area": "Kaakko",
+    "filename": "20270827_KLLn_mestaruuskilpailut_henkilökohtainen_kilpailu.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27952",
+    "deadline": "",
+    "matka": "Pitkä",
+    "cancelled": false,
+    "categories": [
+      "Pitkä"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
+    "date": "2027-08-28",
+    "name": "KLL:n mestaruuskilpailut, viesti",
+    "location": "SK Vuoksi",
+    "area": "Kaakko",
+    "filename": "20270828_KLLn_mestaruuskilpailut_viesti.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27953",
+    "deadline": "",
+    "matka": "",
+    "cancelled": false,
+    "categories": [
+      "Viesti"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
     "date": "2027-08-29",
-    "name": "SM-Knock-Out-sprintti",
+    "name": "SM-Knock-Out-sprintti (WRE)",
     "location": "Lauttakylän Luja",
     "area": "Satakunta",
-    "filename": "20270829_SM-Knock-Out-sprintti.ics",
+    "filename": "20270829_SM-Knock-Out-sprintti_WRE.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/27479",
     "deadline": "",
     "matka": "Sprintti",
@@ -1989,10 +2038,10 @@
   },
   {
     "date": "2027-09-18",
-    "name": "SM-sprintti",
+    "name": "SM-sprintti (WRE)",
     "location": "Pihkaniskat",
     "area": "Uusimaa",
-    "filename": "20270918_SM-sprintti.ics",
+    "filename": "20270918_SM-sprintti_WRE.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/26697",
     "deadline": "",
     "matka": "Sprintti",

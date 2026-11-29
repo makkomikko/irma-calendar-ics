@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//makkomikko//IRMA Calendar//FI
+BEGIN:VEVENT
+SUMMARY:KLL:n mestaruuskilpailut\, henkilökohtainen kilpailu
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+DTSTAMP:20261129T094243Z
+UID:irma-27952-20270827@suunnistusliitto.fi
+DESCRIPTION:Organizer: SK Vuoksi
+LOCATION:Kaakko (SK Vuoksi)
+URL:https://irma.suunnistusliitto.fi/public/competition/view/27952
+END:VEVENT
+END:VCALENDAR
