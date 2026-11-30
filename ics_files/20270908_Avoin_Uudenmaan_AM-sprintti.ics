@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//makkomikko//IRMA Calendar//FI
+BEGIN:VEVENT
+SUMMARY:Avoin Uudenmaan AM-sprintti
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+DTSTAMP:20261130T105155Z
+UID:irma-27946-20270908@suunnistusliitto.fi
+DESCRIPTION:Organizer: Rastihaukat
+LOCATION:Uusimaa (Rastihaukat)
+URL:https://irma.suunnistusliitto.fi/public/competition/view/27946
+END:VEVENT
+END:VCALENDAR

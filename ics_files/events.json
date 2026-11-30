@@ -1908,6 +1908,23 @@
     "holiday_name": ""
   },
   {
+    "date": "2027-09-08",
+    "name": "Avoin Uudenmaan AM-sprintti",
+    "location": "Rastihaukat",
+    "area": "Uusimaa",
+    "filename": "20270908_Avoin_Uudenmaan_AM-sprintti.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27946",
+    "deadline": "",
+    "matka": "Sprintti",
+    "cancelled": false,
+    "categories": [
+      "Sprintti",
+      "AM/FSOM"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
     "date": "2027-09-11",
     "name": "Lynx-keskimatka",
     "location": "Lynx",
