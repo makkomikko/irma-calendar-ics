@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//makkomikko//IRMA Calendar//FI
+BEGIN:VEVENT
+SUMMARY:Finnish Spring -viesti
+DTSTART;VALUE=DATE:20290422
+DTEND;VALUE=DATE:20290423
+DTSTAMP:20261201T182402Z
+UID:irma-27943-20290422@suunnistusliitto.fi
+DESCRIPTION:Organizer: OK Raseborg
+LOCATION:FSO (OK Raseborg)
+URL:https://irma.suunnistusliitto.fi/public/competition/view/27943
+END:VEVENT
+END:VCALENDAR

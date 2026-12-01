@@ -2542,6 +2542,38 @@
     "holiday_name": ""
   },
   {
+    "date": "2029-04-21",
+    "name": "Finnish Spring",
+    "location": "OK Raseborg",
+    "area": "FSO",
+    "filename": "20290421_Finnish_Spring.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27940",
+    "deadline": "",
+    "matka": "Pitkä",
+    "cancelled": false,
+    "categories": [
+      "Pitkä"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
+    "date": "2029-04-22",
+    "name": "Finnish Spring -viesti",
+    "location": "OK Raseborg",
+    "area": "FSO",
+    "filename": "20290422_Finnish_Spring_-viesti.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27943",
+    "deadline": "",
+    "matka": "Keskimatka",
+    "cancelled": false,
+    "categories": [
+      "Viesti"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
     "date": "2029-05-26",
     "name": "SM keskimatka (alustava ajankohta)",
     "location": "Jämsän Retki-Veikot",
