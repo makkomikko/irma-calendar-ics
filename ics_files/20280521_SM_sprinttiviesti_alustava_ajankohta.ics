@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:SM sprinttiviesti (alustava ajankohta)
 DTSTART;VALUE=DATE:20280521
 DTEND;VALUE=DATE:20280522
-DTSTAMP:20261201T182349Z
+DTSTAMP:20261202T233838Z
 UID:irma-27444-20280521@suunnistusliitto.fi
 DESCRIPTION:Organizer: Jatkuva Liike Oy RastiPiikkiö
 LOCATION:Tuntematon Alue (Jatkuva Liike Oy RastiPiikkiö)
