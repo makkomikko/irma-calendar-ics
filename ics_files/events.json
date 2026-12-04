@@ -163,16 +163,17 @@
   },
   {
     "date": "2027-04-25",
-    "name": "Finnish Spring -viesti",
+    "name": "Finnish Spring -viesti, Viestiliigan 2. osakilpailu",
     "location": "OK Trian",
     "area": "FSO",
-    "filename": "20270425_Finnish_Spring_-viesti.ics",
+    "filename": "20270425_Finnish_Spring_-viesti_Viestiliigan_2_osakilpailu.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/27158",
     "deadline": "",
     "matka": "Keskimatka",
     "cancelled": false,
     "categories": [
-      "Viesti"
+      "Viesti",
+      "Viestiliiga"
     ],
     "is_holiday": false,
     "holiday_name": ""
