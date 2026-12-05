@@ -924,22 +924,6 @@
     "holiday_name": ""
   },
   {
-    "date": "2027-06-13",
-    "name": "Sampan pariviesti",
-    "location": "Ylivieskan Kuula",
-    "area": "Keski-Pohjanmaa",
-    "filename": "20270613_Sampan_pariviesti.ics",
-    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27905",
-    "deadline": "",
-    "matka": "Keskimatka",
-    "cancelled": false,
-    "categories": [
-      "Viesti"
-    ],
-    "is_holiday": false,
-    "holiday_name": ""
-  },
-  {
     "date": "2027-06-17",
     "name": "Kajaanin keskimatka M21/W21 (WRE)",
     "location": "Kajaanin Suunnistajat",
