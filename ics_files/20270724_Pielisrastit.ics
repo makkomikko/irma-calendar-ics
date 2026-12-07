@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//makkomikko//IRMA Calendar//FI
+BEGIN:VEVENT
+SUMMARY:Pielisrastit
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+DTSTAMP:20261207T104836Z
+UID:irma-27956-20270724@suunnistusliitto.fi
+DESCRIPTION:Organizer: Nurmeksen Sepot
+LOCATION:Savo-Karjala (Nurmeksen Sepot)
+URL:https://irma.suunnistusliitto.fi/public/competition/view/27956
+END:VEVENT
+END:VCALENDAR

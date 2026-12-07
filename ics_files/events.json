@@ -1322,12 +1322,44 @@
     "holiday_name": ""
   },
   {
+    "date": "2027-07-24",
+    "name": "Pielisrastit",
+    "location": "Nurmeksen Sepot",
+    "area": "Savo-Karjala",
+    "filename": "20270724_Pielisrastit.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27956",
+    "deadline": "",
+    "matka": "Keskimatka",
+    "cancelled": false,
+    "categories": [
+      "Keskimatka"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
     "date": "2027-07-25",
     "name": "Tampere-suunnistus",
     "location": "Koovee",
     "area": "Häme",
     "filename": "20270725_Tampere-suunnistus.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/27832",
+    "deadline": "",
+    "matka": "Pitkä",
+    "cancelled": false,
+    "categories": [
+      "Pitkä"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
+    "date": "2027-07-25",
+    "name": "Pielisrastit",
+    "location": "Nurmeksen Sepot",
+    "area": "Savo-Karjala",
+    "filename": "20270725_Pielisrastit.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27957",
     "deadline": "",
     "matka": "Pitkä",
     "cancelled": false,
