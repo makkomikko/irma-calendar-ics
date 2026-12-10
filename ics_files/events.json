@@ -1942,6 +1942,23 @@
     "holiday_name": ""
   },
   {
+    "date": "2027-09-10",
+    "name": "Avoin Eepeen ja ÖID:n AM-yö/Öppen Eepee och ÖIDM Natt",
+    "location": "Lapuan Virkiä",
+    "area": "Etelä-Pohjanmaa",
+    "filename": "20270910_Avoin_Eepeen_ja_ÖIDn_AM-yöÖppen_Eepee_och_ÖIDM_Natt.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27959",
+    "deadline": "",
+    "matka": "Pitkä",
+    "cancelled": false,
+    "categories": [
+      "Yö",
+      "AM/FSOM"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
     "date": "2027-09-11",
     "name": "Lynx-keskimatka",
     "location": "Lynx",
