@@ -2007,6 +2007,40 @@
     "holiday_name": ""
   },
   {
+    "date": "2027-09-11",
+    "name": "Savo-Karjalan am-keski",
+    "location": "Kalevan Rasti",
+    "area": "Savo-Karjala",
+    "filename": "20270911_Savo-Karjalan_am-keski.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27917",
+    "deadline": "",
+    "matka": "Keskimatka",
+    "cancelled": false,
+    "categories": [
+      "AM/FSOM",
+      "Keskimatka"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
+    "date": "2027-09-11",
+    "name": "Savo-Karjalan am-yö",
+    "location": "Kalevan Rasti",
+    "area": "Savo-Karjala",
+    "filename": "20270911_Savo-Karjalan_am-yö.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27965",
+    "deadline": "",
+    "matka": "Keskimatka",
+    "cancelled": false,
+    "categories": [
+      "Yö",
+      "AM/FSOM"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
     "date": "2027-09-12",
     "name": "Espoosprintti 1. kilpailu",
     "location": "Espoon Akilles Leppävaaran Sisu",

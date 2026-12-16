@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//makkomikko//IRMA Calendar//FI
+BEGIN:VEVENT
+SUMMARY:Savo-Karjalan am-yö
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+DTSTAMP:20261216T130310Z
+UID:irma-27965-20270911@suunnistusliitto.fi
+DESCRIPTION:Organizer: Kalevan Rasti
+LOCATION:Savo-Karjala (Kalevan Rasti)
+URL:https://irma.suunnistusliitto.fi/public/competition/view/27965
+END:VEVENT
+END:VCALENDAR
