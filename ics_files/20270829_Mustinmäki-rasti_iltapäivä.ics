@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//makkomikko//IRMA Calendar//FI
+BEGIN:VEVENT
+SUMMARY:Mustinmäki-rasti\, iltapäivä
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+DTSTAMP:20261217T075825Z
+UID:irma-27963-20270829@suunnistusliitto.fi
+DESCRIPTION:Organizer: Savon Suunta
+LOCATION:Savo-Karjala (Savon Suunta)
+URL:https://irma.suunnistusliitto.fi/public/competition/view/27963
+END:VEVENT
+END:VCALENDAR

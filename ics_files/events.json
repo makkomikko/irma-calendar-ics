@@ -1908,6 +1908,38 @@
     "holiday_name": ""
   },
   {
+    "date": "2027-08-29",
+    "name": "Mustinmäki-rasti, aamupäivä",
+    "location": "Savon Suunta",
+    "area": "Savo-Karjala",
+    "filename": "20270829_Mustinmäki-rasti_aamupäivä.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27962",
+    "deadline": "",
+    "matka": "Keskimatka",
+    "cancelled": false,
+    "categories": [
+      "Keskimatka"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
+    "date": "2027-08-29",
+    "name": "Mustinmäki-rasti, iltapäivä",
+    "location": "Savon Suunta",
+    "area": "Savo-Karjala",
+    "filename": "20270829_Mustinmäki-rasti_iltapäivä.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27963",
+    "deadline": "",
+    "matka": "Keskimatka",
+    "cancelled": false,
+    "categories": [
+      "Keskimatka"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
     "date": "2027-09-04",
     "name": "SM-pitkä matka",
     "location": "Anttolan Urheilijat",
