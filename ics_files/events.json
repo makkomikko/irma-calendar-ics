@@ -1941,11 +1941,28 @@
   },
   {
     "date": "2027-09-04",
-    "name": "SM-pitkä matka",
+    "name": "SM-pitkä matka, karsinta",
     "location": "Anttolan Urheilijat",
     "area": "Kaakko",
-    "filename": "20270904_SM-pitkä_matka.ics",
+    "filename": "20270904_SM-pitkä_matka_karsinta.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/26676",
+    "deadline": "",
+    "matka": "Pitkä",
+    "cancelled": false,
+    "categories": [
+      "Pitkä",
+      "SM"
+    ],
+    "is_holiday": false,
+    "holiday_name": ""
+  },
+  {
+    "date": "2027-09-05",
+    "name": "SM-pitkä matka, finaali",
+    "location": "Anttolan Urheilijat",
+    "area": "Kaakko",
+    "filename": "20270905_SM-pitkä_matka_finaali.ics",
+    "link": "https://irma.suunnistusliitto.fi/public/competition/view/27968",
     "deadline": "",
     "matka": "Pitkä",
     "cancelled": false,

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//makkomikko//IRMA Calendar//FI
+BEGIN:VEVENT
+SUMMARY:SM-pitkä matka\, finaali
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+DTSTAMP:20261222T081710Z
+UID:irma-27968-20270905@suunnistusliitto.fi
+DESCRIPTION:Organizer: Anttolan Urheilijat
+LOCATION:Kaakko (Anttolan Urheilijat)
+URL:https://irma.suunnistusliitto.fi/public/competition/view/27968
+END:VEVENT
+END:VCALENDAR
