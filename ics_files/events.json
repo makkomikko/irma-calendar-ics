@@ -815,16 +815,16 @@
   },
   {
     "date": "2027-06-12",
-    "name": "Storfallets nationella",
+    "name": "Ann-Mays minnestävling / Ann-Mayn muistokilpailu",
     "location": "Solf IK",
     "area": "FSO",
-    "filename": "20270612_Storfallets_nationella.ics",
+    "filename": "20270612_Ann-Mays_minnestävling__Ann-Mayn_muistokilpailu.ics",
     "link": "https://irma.suunnistusliitto.fi/public/competition/view/27816",
     "deadline": "",
-    "matka": "Pitkä",
+    "matka": "Keskimatka",
     "cancelled": false,
     "categories": [
-      "Pitkä"
+      "Keskimatka"
     ],
     "is_holiday": false,
     "holiday_name": ""
